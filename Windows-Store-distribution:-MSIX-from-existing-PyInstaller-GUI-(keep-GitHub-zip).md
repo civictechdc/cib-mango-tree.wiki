@@ -1,4 +1,4 @@
-This Issue serves as archival material, describing the process required to publish the CIB Mango Tree to the Microsoft Windows Store.
+This wiki entry serves as archival material, describing the process required to publish the CIB Mango Tree to the Microsoft Windows Store.
 
 Originally, it was Issue #391. It was moved to this wiki because it's more suited here.
 
