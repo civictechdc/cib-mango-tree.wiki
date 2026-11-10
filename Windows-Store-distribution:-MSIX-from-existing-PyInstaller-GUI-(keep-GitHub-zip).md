@@ -61,7 +61,7 @@ To access the Windows Partner Center, you will need:
 
 ### Optional — Microsoft Learn MCP
 
-Optional for local development only: the `microsoft-learn` MCP server can look up Store/MSIX docs while you work. It is not required to publish. Contributors using AI tooling will follow the CIB Mango Tree AI Policy.
+Optional for local development only: the `microsoft-learn` MCP server can look up Store/MSIX docs while you work. It is not required to publish. Contributors using AI tooling will follow the [CIB Mango Tree AI Policy](https://github.com/civictechdc/cib-mango-tree/blob/main/AI_POLICY.md).
 
 ## Phase 1 — Initial setup (reference)
 
