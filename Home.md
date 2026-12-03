@@ -8,5 +8,5 @@ Maintainer and project notes that do not need to live in the versioned docs site
 
 ## Other pages
 
-- [Windows Store distribution: MSIX from existing PyInstaller GUI (keep GitHub zip)](Windows-Store-distribution:-MSIX-from-existing-PyInstaller-GUI-(keep-GitHub-zip))
+- [Windows Store distribution: MSIX from existing PyInstaller GUI](Windows-Store-distribution:-MSIX-from-existing-PyInstaller-GUI-(keep-GitHub-zip))
 - [Linktree](https://github.com/civictechdc/cib-mango-tree/wiki/Linktree)
