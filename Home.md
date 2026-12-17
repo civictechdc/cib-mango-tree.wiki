@@ -5,6 +5,7 @@ Maintainer and project notes that do not need to live in the versioned docs site
 ## Maintainer docs
 
 - **[Release Checklist](Release-Checklist)** — full runbook for cutting a release (version bumps, audits, tag, publish)
+- **[Figma Import](Figma-Import)** — overview of how the MCP-assisted import of Figma-to-app works.
 
 ## Other pages
 
