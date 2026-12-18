@@ -124,6 +124,17 @@ cd ../../../
   - If local `pip-audit --skip-editable` and `pnpm audit` are clean, you do **not** need to resolve every alert one-by-one before continuing.
   - Optional: skim **Critical/High** only for packages you did not already upgrade; otherwise treat remaining opens as expected to clear after merge.
 
+## Code review & dead-code check
+
+Done when: automated bug/security reviews (if available) and a dead/unreachable code scan have been reviewed, and any blocking findings are fixed or noted for follow-up.
+
+- [ ] Run **Bugbot** and **Securitybot** agents (if available in your editor/workflow) against the release branch to check for bugs and security issues
+- [ ] Run a dead / unreachable code review (for example, using `vulture` or similar static analysis tools) and remove or triage unused/unreachable code:
+
+```bash
+uvx vulture src --min-confidence 60
+```
+
 ## Release documentation / Changelog
 
 Done when: `[Unreleased]` is renamed for this version and a new empty `[Unreleased]` section sits above it.
