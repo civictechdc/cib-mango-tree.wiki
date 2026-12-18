@@ -2,7 +2,7 @@
 
 The Figma library is the source for GUI colors and screen layout. The app does not read Figma, and it does not read the map. It imports `src/cibmangotree/gui/theme.py`.
 
-The map is `ux/figma.md`. It has two tables:
+The map is `ux/figma-map.md`. It has two tables:
 
 - **Colors** maps each Figma color variable to a `GuiColors` field.
 - **Screens** maps each frame on the page **Updated Screens Only** to a Python file under `src/cibmangotree/gui/`.
@@ -40,7 +40,7 @@ Naming one frame or only the shell limits the screen skill to that part. It does
 
 ## Color update
 
-`figma-colors` reads the live color variables from the file linked in `ux/figma.md`.
+`figma-colors` reads the live color variables from the file linked in `ux/figma-map.md`.
 
 It updates:
 
@@ -69,27 +69,27 @@ Before you commit a color update, check:
 
 ## Screen update
 
-`figma-screens` reads the live frames from the file linked in `ux/figma.md`.
+`figma-screens` reads the live frames from the file linked in `ux/figma-map.md`.
 
 **Shell.** The shared page background, header, and footer.
 
 1. Read the frames on **Updated Screens Only** and the Footer component those frames use.
 2. Write the page background, header, and footer in `src/cibmangotree/gui/base.py`.
-3. Put colors, type, spacing, and radius in `ux/figma.md`, then in `theme.py`. Use those constants in `base.py`.
+3. Put colors, type, spacing, and radius in `ux/figma-map.md`, then in `theme.py`. Use those constants in `base.py`.
 4. Leave every file under `pages/`, `components/`, and `dashboards/` alone.
 
 **Screens.** Each row in the **Screens** table.
 
 1. Read that frame.
 2. Edit the Python file named in the row.
-3. Put new colors, type, spacing, and radius in `ux/figma.md`, then in `theme.py`. Put the layout in the Python file.
+3. Put new colors, type, spacing, and radius in `ux/figma-map.md`, then in `theme.py`. Put the layout in the Python file.
 4. Leave `base.py` alone. The shell pass owns it.
 
 Several rows can name the same Python file. Logo options and extra dashboard sizes are the same file. Read each of those frames, then update that file once.
 
 A screen pass adds layout, type, spacing, and radius constants by hand. It leaves constants the current frame does not change. It does not replace `GuiColors` hexes. If a frame's color variable disagrees with `GuiColors`, stop and run the color skill for that variable.
 
-Two fills on frame **01 Welcome** are not color variables: the Delete button `#ebe7e0` (`color_button_muted`) and the selected project row `#d8e5f5` (`color_row_selected`). Frame **11a Manage Analyses** and the **05 Map Columns** table use `#fefefe` (`color_dialog_surface`). Those notes live in `ux/figma.md`.
+Two fills on frame **01 Welcome** are not color variables: the Delete button `#ebe7e0` (`color_button_muted`) and the selected project row `#d8e5f5` (`color_row_selected`). Frame **11a Manage Analyses** and the **05 Map Columns** table use `#fefefe` (`color_dialog_surface`). Those notes live in `ux/figma-map.md`.
 
 ## theme.py
 
@@ -116,4 +116,4 @@ A hex passed to `color=` paints the background only. The label does not follow t
 
 Pages, components, and dashboards import named constants from `theme.py` for `.classes()`, `.style()`, and `.props()`. The `gui-styles` pre-commit hook rejects string literals in those calls. Quasar `color=` slot names are allowed.
 
-Add a missing Figma value to `ux/figma.md` first, then add the constant in `theme.py`, then use the constant.
+Add a missing Figma value to `ux/figma-map.md` first, then add the constant in `theme.py`, then use the constant.
