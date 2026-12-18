@@ -9,6 +9,15 @@ The map is `ux/figma-map.md`. It has two tables:
 
 The library link is at the top of that file.
 
+## Preparing the Figma frames
+
+Each frame listed in the **Screens** table should contain only the elements that depict the UI. Keep frame content clean:
+
+- Keep only the components, instances, and layers that show or diagram the screen layout.
+- Remove anything that is not part of the UI: design notes, callouts, arrows, redlines, specification text, sticky notes, comments, reference screenshots, and unused or hidden layers.
+
+The update reads everything inside a frame as part of the UI, so extraneous elements can produce an incorrect screen update.
+
 ## Before you start
 
 Connect the MCP server named **figma** (`https://mcp.figma.com/mcp`).
